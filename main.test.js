@@ -1,15 +1,16 @@
 const {
     capitalize,
     reverseString,
-    calculator
+    calculator,
+    caesarCipher
 } = require('./main.js');
 
 test("capitalization of amine is equal to Amine", () => {
-  expect(capitalize("amine")).toBe("Amine");
+    expect(capitalize("amine")).toBe("Amine");
 });
 
 test("string reversal of Good norming is equal to gnimron dooG", () => {
-  expect(reverseString("Good morning")).toBe("gninrom dooG");
+    expect(reverseString("Good morning")).toBe("gninrom dooG");
 });
 
 describe("has a calculator object with all its functionalities", () => {
@@ -29,3 +30,18 @@ describe("has a calculator object with all its functionalities", () => {
         expect(calculator.multiply(1, 2)).toBe(2);
     });
 });
+
+describe("Caesar ciphering testing for different cases", () => {
+    test("Caesar ciphering lower letter only with shift equal to 3", () => {
+        expect(caesarCipher("aminez", 3)).toBe("dplqhc");
+    });
+
+    test("Caesar ciphering upper letter only with shift equal to 5", () => {
+        expect(caesarCipher("AMINZ", 5)).toBe("FRNSE");
+    });
+
+    test("Caesar ciphering upper + lower for shift bigger than number of alphabet (50)", () => {
+        expect(caesarCipher("LolZ", 50)).toBe("JmjX");
+    });
+})
+

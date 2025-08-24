@@ -21,8 +21,27 @@ const calculator = {
     multiply: (a, b) => a * b,
 }
 
+function caesarCipher(str, shiftFactor)
+{
+    if( shiftFactor == 0 )
+        return str;
+
+    const alphabetStartLowerCase = 'a'.charCodeAt(0);
+    const alphabetStartUpperCase = 'A'.charCodeAt(0);
+    const alphabetSize = 1 + 'z'.charCodeAt(0) - alphabetStartLowerCase;
+
+    return String.fromCharCode(...str.split("").map(char => {
+        const charCode = char.charCodeAt(0);
+
+        return charCode < alphabetStartLowerCase
+            ? alphabetStartUpperCase + ((charCode - alphabetStartUpperCase + shiftFactor) % alphabetSize)
+            : alphabetStartLowerCase + ((charCode - alphabetStartLowerCase + shiftFactor) % alphabetSize);
+    }));
+}
+
 module.exports = {
     capitalize,
     reverseString,
-    calculator
+    calculator,
+    caesarCipher
 };

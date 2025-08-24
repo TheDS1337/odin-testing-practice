@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1756041155722" clover="3.2.0">
-  <project timestamp="1756041155722" name="All files">
-    <metrics statements="22" coveredstatements="19" conditionals="14" coveredconditionals="11" methods="8" coveredmethods="8" elements="44" coveredelements="38" complexity="0" loc="22" ncloc="22" packages="1" files="1" classes="1"/>
+<coverage generated="1756041692642" clover="3.2.0">
+  <project timestamp="1756041692643" name="All files">
+    <metrics statements="27" coveredstatements="24" conditionals="18" coveredconditionals="14" methods="12" coveredmethods="12" elements="57" coveredelements="50" complexity="0" loc="27" ncloc="27" packages="1" files="1" classes="1"/>
     <file name="main.js" path="/home/ds/repos/odin-testing-practice/main.js">
-      <metrics statements="22" coveredstatements="19" conditionals="14" coveredconditionals="11" methods="8" coveredmethods="8"/>
+      <metrics statements="27" coveredstatements="24" conditionals="18" coveredconditionals="14" methods="12" coveredmethods="12"/>
       <line num="3" count="1" type="cond" truecount="1" falsecount="1"/>
       <line num="4" count="0" type="stmt"/>
       <line num="6" count="1" type="stmt"/>
@@ -25,7 +25,12 @@
       <line num="43" count="4" type="stmt"/>
       <line num="44" count="28" type="stmt"/>
       <line num="46" count="28" type="cond" truecount="4" falsecount="0"/>
-      <line num="54" count="1" type="stmt"/>
+      <line num="56" count="1" type="stmt"/>
+      <line num="58" count="1" type="stmt"/>
+      <line num="59" count="6" type="stmt"/>
+      <line num="60" count="5" type="cond" truecount="1" falsecount="1"/>
+      <line num="61" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="66" count="1" type="stmt"/>
     </file>
   </project>
 </coverage>

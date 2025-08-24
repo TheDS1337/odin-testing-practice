@@ -2,7 +2,8 @@ const {
     capitalize,
     reverseString,
     calculator,
-    caesarCipher
+    caesarCipher,
+    analyzeArray
 } = require('./main.js');
 
 test("capitalization of amine is equal to Amine", () => {
@@ -49,3 +50,11 @@ describe("Caesar ciphering testing for different cases", () => {
     });
 })
 
+test("analyzeArray returns correct information for [1, 8, 3, 4, 2, 6]", () => {
+        expect(analyzeArray([1, 8, 3, 4, 2, 6])).toEqual({
+            average: 4,
+            min: 1,
+            max: 8,
+            length: 6
+        });
+});

@@ -51,9 +51,22 @@ function caesarCipher(str, shiftFactor)
     }));
 }
 
+function analyzeArray(arr)
+{
+    const length = arr.length;
+
+    return {
+        average: arr.reduce((acc, curr) => acc + curr, 0) / length,
+        min: arr.reduce((acc, curr) => curr < acc ? curr : acc),
+        max: arr.reduce((acc, curr) => curr > acc ? curr : acc),
+        length
+    };
+}
+
 module.exports = {
     capitalize,
     reverseString,
     calculator,
-    caesarCipher
+    caesarCipher,
+    analyzeArray
 };

@@ -43,5 +43,9 @@ describe("Caesar ciphering testing for different cases", () => {
     test("Caesar ciphering upper + lower for shift bigger than number of alphabet (50)", () => {
         expect(caesarCipher("LolZ", 50)).toBe("JmjX");
     });
+
+    test("Caesar ciphering with not only alphabet, but additional characters", () => {
+        expect(caesarCipher("Hello, World!", 3)).toBe("Khoor, Zruog!");
+    });
 })
 

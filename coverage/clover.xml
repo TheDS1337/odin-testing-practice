@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1756040815571" clover="3.2.0">
-  <project timestamp="1756040815571" name="All files">
-    <metrics statements="20" coveredstatements="17" conditionals="8" coveredconditionals="5" methods="8" coveredmethods="8" elements="36" coveredelements="30" complexity="0" loc="20" ncloc="20" packages="1" files="1" classes="1"/>
+<coverage generated="1756041155722" clover="3.2.0">
+  <project timestamp="1756041155722" name="All files">
+    <metrics statements="22" coveredstatements="19" conditionals="14" coveredconditionals="11" methods="8" coveredmethods="8" elements="44" coveredelements="38" complexity="0" loc="22" ncloc="22" packages="1" files="1" classes="1"/>
     <file name="main.js" path="/home/ds/repos/odin-testing-practice/main.js">
-      <metrics statements="20" coveredstatements="17" conditionals="8" coveredconditionals="5" methods="8" coveredmethods="8"/>
+      <metrics statements="22" coveredstatements="19" conditionals="14" coveredconditionals="11" methods="8" coveredmethods="8"/>
       <line num="3" count="1" type="cond" truecount="1" falsecount="1"/>
       <line num="4" count="0" type="stmt"/>
       <line num="6" count="1" type="stmt"/>
@@ -15,15 +15,17 @@
       <line num="19" count="1" type="stmt"/>
       <line num="20" count="1" type="stmt"/>
       <line num="21" count="1" type="stmt"/>
-      <line num="26" count="3" type="cond" truecount="1" falsecount="1"/>
+      <line num="26" count="4" type="cond" truecount="1" falsecount="1"/>
       <line num="27" count="0" type="stmt"/>
-      <line num="29" count="3" type="stmt"/>
-      <line num="30" count="3" type="stmt"/>
-      <line num="31" count="3" type="stmt"/>
-      <line num="33" count="3" type="stmt"/>
-      <line num="34" count="15" type="stmt"/>
-      <line num="36" count="15" type="cond" truecount="2" falsecount="0"/>
-      <line num="42" count="1" type="stmt"/>
+      <line num="29" count="4" type="stmt"/>
+      <line num="34" count="4" type="stmt"/>
+      <line num="39" count="4" type="stmt"/>
+      <line num="40" count="4" type="stmt"/>
+      <line num="41" count="4" type="stmt"/>
+      <line num="43" count="4" type="stmt"/>
+      <line num="44" count="28" type="stmt"/>
+      <line num="46" count="28" type="cond" truecount="4" falsecount="0"/>
+      <line num="54" count="1" type="stmt"/>
     </file>
   </project>
 </coverage>

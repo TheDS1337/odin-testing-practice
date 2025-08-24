@@ -26,16 +26,28 @@ function caesarCipher(str, shiftFactor)
     if( shiftFactor == 0 )
         return str;
 
+    const alphabetLowerCase = {
+        start: 'a'.charCodeAt(0),
+        end: 'z'.charCodeAt(0)
+    }
+
+    const alphabettUpperCase = {
+        start: 'A'.charCodeAt(0),
+        end: 'Z'.charCodeAt(0)
+    }
+
     const alphabetStartLowerCase = 'a'.charCodeAt(0);
     const alphabetStartUpperCase = 'A'.charCodeAt(0);
-    const alphabetSize = 1 + 'z'.charCodeAt(0) - alphabetStartLowerCase;
+    const alphabetSize = 1 + alphabetLowerCase.end - alphabetLowerCase.start;
 
     return String.fromCharCode(...str.split("").map(char => {
         const charCode = char.charCodeAt(0);
 
-        return charCode < alphabetStartLowerCase
-            ? alphabetStartUpperCase + ((charCode - alphabetStartUpperCase + shiftFactor) % alphabetSize)
-            : alphabetStartLowerCase + ((charCode - alphabetStartLowerCase + shiftFactor) % alphabetSize);
+        return charCode >= alphabettUpperCase.start && charCode <= alphabettUpperCase.end
+            ? alphabettUpperCase.start + ((charCode - alphabettUpperCase.start + shiftFactor) % alphabetSize)
+            : charCode >= alphabetLowerCase.start && charCode <= alphabetLowerCase.end
+            ? alphabetLowerCase.start + ((charCode - alphabetLowerCase.start + shiftFactor) % alphabetSize)
+            : charCode;
     }));
 }
 

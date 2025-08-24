@@ -1,5 +1,8 @@
 function capitalize(str)
 {
+    if( typeof str !== "string" )
+        return null;
+
     if( str.length < 1 )
         return '';
 
@@ -8,6 +11,9 @@ function capitalize(str)
 
 function reverseString(str)
 {
+    if( typeof str !== "string" )
+        return null;
+
     if( str.length < 1 )
         return '';
 
@@ -23,6 +29,12 @@ const calculator = {
 
 function caesarCipher(str, shiftFactor)
 {
+    if( typeof str !== "string" )
+        return null;
+
+    if( str.length < 1 )
+        return '';
+
     if( shiftFactor == 0 )
         return str;
 
@@ -36,8 +48,6 @@ function caesarCipher(str, shiftFactor)
         end: 'Z'.charCodeAt(0)
     }
 
-    const alphabetStartLowerCase = 'a'.charCodeAt(0);
-    const alphabetStartUpperCase = 'A'.charCodeAt(0);
     const alphabetSize = 1 + alphabetLowerCase.end - alphabetLowerCase.start;
 
     return String.fromCharCode(...str.split("").map(char => {
@@ -53,6 +63,9 @@ function caesarCipher(str, shiftFactor)
 
 function analyzeArray(arr)
 {
+    if( !Array.isArray(arr) )
+        return null;
+
     const length = arr.length;
 
     return {

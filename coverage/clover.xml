@@ -1,36 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1756041692642" clover="3.2.0">
-  <project timestamp="1756041692643" name="All files">
-    <metrics statements="27" coveredstatements="24" conditionals="18" coveredconditionals="14" methods="12" coveredmethods="12" elements="57" coveredelements="50" complexity="0" loc="27" ncloc="27" packages="1" files="1" classes="1"/>
+<coverage generated="1756042057396" clover="3.2.0">
+  <project timestamp="1756042057396" name="All files">
+    <metrics statements="35" coveredstatements="27" conditionals="28" coveredconditionals="19" methods="12" coveredmethods="12" elements="75" coveredelements="58" complexity="0" loc="35" ncloc="35" packages="1" files="1" classes="1"/>
     <file name="main.js" path="/home/ds/repos/odin-testing-practice/main.js">
-      <metrics statements="27" coveredstatements="24" conditionals="18" coveredconditionals="14" methods="12" coveredmethods="12"/>
+      <metrics statements="35" coveredstatements="27" conditionals="28" coveredconditionals="19" methods="12" coveredmethods="12"/>
       <line num="3" count="1" type="cond" truecount="1" falsecount="1"/>
       <line num="4" count="0" type="stmt"/>
-      <line num="6" count="1" type="stmt"/>
-      <line num="11" count="1" type="cond" truecount="1" falsecount="1"/>
-      <line num="12" count="0" type="stmt"/>
-      <line num="14" count="1" type="stmt"/>
-      <line num="17" count="1" type="stmt"/>
-      <line num="18" count="1" type="stmt"/>
-      <line num="19" count="1" type="stmt"/>
+      <line num="6" count="1" type="cond" truecount="1" falsecount="1"/>
+      <line num="7" count="0" type="stmt"/>
+      <line num="9" count="1" type="stmt"/>
+      <line num="14" count="1" type="cond" truecount="1" falsecount="1"/>
+      <line num="15" count="0" type="stmt"/>
+      <line num="17" count="1" type="cond" truecount="1" falsecount="1"/>
+      <line num="18" count="0" type="stmt"/>
       <line num="20" count="1" type="stmt"/>
-      <line num="21" count="1" type="stmt"/>
-      <line num="26" count="4" type="cond" truecount="1" falsecount="1"/>
-      <line num="27" count="0" type="stmt"/>
-      <line num="29" count="4" type="stmt"/>
-      <line num="34" count="4" type="stmt"/>
-      <line num="39" count="4" type="stmt"/>
-      <line num="40" count="4" type="stmt"/>
+      <line num="23" count="1" type="stmt"/>
+      <line num="24" count="1" type="stmt"/>
+      <line num="25" count="1" type="stmt"/>
+      <line num="26" count="1" type="stmt"/>
+      <line num="27" count="1" type="stmt"/>
+      <line num="32" count="4" type="cond" truecount="1" falsecount="1"/>
+      <line num="33" count="0" type="stmt"/>
+      <line num="35" count="4" type="cond" truecount="1" falsecount="1"/>
+      <line num="36" count="0" type="stmt"/>
+      <line num="38" count="4" type="cond" truecount="1" falsecount="1"/>
+      <line num="39" count="0" type="stmt"/>
       <line num="41" count="4" type="stmt"/>
-      <line num="43" count="4" type="stmt"/>
-      <line num="44" count="28" type="stmt"/>
-      <line num="46" count="28" type="cond" truecount="4" falsecount="0"/>
-      <line num="56" count="1" type="stmt"/>
-      <line num="58" count="1" type="stmt"/>
-      <line num="59" count="6" type="stmt"/>
-      <line num="60" count="5" type="cond" truecount="1" falsecount="1"/>
-      <line num="61" count="5" type="cond" truecount="2" falsecount="0"/>
-      <line num="66" count="1" type="stmt"/>
+      <line num="46" count="4" type="stmt"/>
+      <line num="51" count="4" type="stmt"/>
+      <line num="53" count="4" type="stmt"/>
+      <line num="54" count="28" type="stmt"/>
+      <line num="56" count="28" type="cond" truecount="4" falsecount="0"/>
+      <line num="66" count="1" type="cond" truecount="1" falsecount="1"/>
+      <line num="67" count="0" type="stmt"/>
+      <line num="69" count="1" type="stmt"/>
+      <line num="71" count="1" type="stmt"/>
+      <line num="72" count="6" type="stmt"/>
+      <line num="73" count="5" type="cond" truecount="1" falsecount="1"/>
+      <line num="74" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="79" count="1" type="stmt"/>
     </file>
   </project>
 </coverage>
